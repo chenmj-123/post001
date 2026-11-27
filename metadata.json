@@ -1,0 +1,6 @@
+{
+  "name": "社群貼文小幫手",
+  "description": "專為教育現場與師生專案打造的AI社群貼文生成工具，支援照片上傳、多風格轉換、重點提煉與一鍵複製分享",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
